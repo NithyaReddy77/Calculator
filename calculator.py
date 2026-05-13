@@ -4,6 +4,7 @@ def add(a, b):
     return a + b
 
 def subtract(a, b):
+    print("Subtracting numbers...")
     return a - b
 
 def multiply(a, b):
